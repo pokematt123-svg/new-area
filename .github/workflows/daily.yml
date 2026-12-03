@@ -7,6 +7,8 @@ on:
     # 9:00 or later in Toronto and today's area doesn't exist yet.
     - cron: '2 13 * * *'
     - cron: '2 14 * * *'
+    # A later retry, in case Wikipedia or GitHub had a hiccup earlier.
+    - cron: '17 16 * * *'
   workflow_dispatch:
     inputs:
       force:
@@ -18,6 +20,7 @@ on:
     paths: ['scripts/**', 'site/style.css']
 
 permissions:
+  actions: write
   contents: write
   pages: write
   id-token: write
@@ -68,6 +71,14 @@ jobs:
             git commit -m "New area for $(TZ=America/Toronto date +%F)"
             git push
           fi
+
+      # GitHub pauses scheduled workflows after 60 quiet days. Re-enabling
+      # this workflow on every run keeps it from ever being paused.
+      - name: Keep the daily schedule alive
+        if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/daily.yml/enable" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
