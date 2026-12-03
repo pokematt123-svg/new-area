@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-03",
+  "qid": "Q11638070",
+  "title": "Henoko",
+  "url": "https://en.wikipedia.org/wiki/Henoko",
+  "name": "Henoko",
+  "description": "human settlement in Japan",
+  "country": "Japan",
+  "region": "Nago",
+  "lat": 26.52319444,
+  "lon": 128.03241667,
+  "voyage": null,
+  "photos": [
+    {
+      "file": "File:20100526辺野古.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:20100526%E8%BE%BA%E9%87%8E%E5%8F%A4.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/20100526%E8%BE%BA%E9%87%8E%E5%8F%A4.JPG/1280px-20100526%E8%BE%BA%E9%87%8E%E5%8F%A4.JPG",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Sonata",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "名護市辺野古地区空撮、美しいサンゴ礁のリーフに囲まれる。"
+    },
+    {
+      "file": "File:20100526辺野古広域画像.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:20100526%E8%BE%BA%E9%87%8E%E5%8F%A4%E5%BA%83%E5%9F%9F%E7%94%BB%E5%83%8F.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/20100526%E8%BE%BA%E9%87%8E%E5%8F%A4%E5%BA%83%E5%9F%9F%E7%94%BB%E5%83%8F.JPG/1280px-20100526%E8%BE%BA%E9%87%8E%E5%8F%A4%E5%BA%83%E5%9F%9F%E7%94%BB%E5%83%8F.JPG",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Sonata",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "名護市周辺空撮、美しいサンゴ礁のリーフが辺野古地区周辺で発達している。"
+    },
+    {
+      "file": "File:駐車禁止 関係者以外 車両進入禁止 (38845652641).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%A7%90%E8%BB%8A%E7%A6%81%E6%AD%A2_%E9%96%A2%E4%BF%82%E8%80%85%E4%BB%A5%E5%A4%96_%E8%BB%8A%E4%B8%A1%E9%80%B2%E5%85%A5%E7%A6%81%E6%AD%A2_(38845652641).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E9%A7%90%E8%BB%8A%E7%A6%81%E6%AD%A2_%E9%96%A2%E4%BF%82%E8%80%85%E4%BB%A5%E5%A4%96_%E8%BB%8A%E4%B8%A1%E9%80%B2%E5%85%A5%E7%A6%81%E6%AD%A2_%2838845652641%29.jpg/1280px-%E9%A7%90%E8%BB%8A%E7%A6%81%E6%AD%A2_%E9%96%A2%E4%BF%82%E8%80%85%E4%BB%A5%E5%A4%96_%E8%BB%8A%E4%B8%A1%E9%80%B2%E5%85%A5%E7%A6%81%E6%AD%A2_%2838845652641%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Hajime NAKANO from Tokyo, Japan",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "NAHAマラソン2017, 辺野古, 嘉手納"
+    },
+    {
+      "file": "File:NAHAマラソン2017, 辺野古, 嘉手納 (38814578532).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:NAHA%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B32017,_%E8%BE%BA%E9%87%8E%E5%8F%A4,_%E5%98%89%E6%89%8B%E7%B4%8D_(38814578532).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/NAHA%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B32017%2C_%E8%BE%BA%E9%87%8E%E5%8F%A4%2C_%E5%98%89%E6%89%8B%E7%B4%8D_%2838814578532%29.jpg/1280px-NAHA%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B32017%2C_%E8%BE%BA%E9%87%8E%E5%8F%A4%2C_%E5%98%89%E6%89%8B%E7%B4%8D_%2838814578532%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Hajime NAKANO from Tokyo, Japan",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "NAHAマラソン2017, 辺野古, 嘉手納"
+    },
+    {
+      "file": "File:座り込み 5068日 (25872367757).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%BA%A7%E3%82%8A%E8%BE%BC%E3%81%BF_5068%E6%97%A5_(25872367757).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%E5%BA%A7%E3%82%8A%E8%BE%BC%E3%81%BF_5068%E6%97%A5_%2825872367757%29.jpg/1280px-%E5%BA%A7%E3%82%8A%E8%BE%BC%E3%81%BF_5068%E6%97%A5_%2825872367757%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Hajime NAKANO from Tokyo, Japan",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "名護市辺野古"
+    },
+    {
+      "file": "File:沖縄工業高等専門学校 メディア棟 寮生専用レストラン.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%96%E7%B8%84%E5%B7%A5%E6%A5%AD%E9%AB%98%E7%AD%89%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1_%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A3%9F_%E5%AF%AE%E7%94%9F%E5%B0%82%E7%94%A8%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%E6%B2%96%E7%B8%84%E5%B7%A5%E6%A5%AD%E9%AB%98%E7%AD%89%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1_%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A3%9F_%E5%AF%AE%E7%94%9F%E5%B0%82%E7%94%A8%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.jpg/1280px-%E6%B2%96%E7%B8%84%E5%B7%A5%E6%A5%AD%E9%AB%98%E7%AD%89%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1_%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A3%9F_%E5%AF%AE%E7%94%9F%E5%B0%82%E7%94%A8%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Shu1107",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "寮生専用レストラン"
+    },
+    {
+      "file": "File:沖縄工業高等専門学校 メディア棟 一般食レストラン.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%96%E7%B8%84%E5%B7%A5%E6%A5%AD%E9%AB%98%E7%AD%89%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1_%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A3%9F_%E4%B8%80%E8%88%AC%E9%A3%9F%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%E6%B2%96%E7%B8%84%E5%B7%A5%E6%A5%AD%E9%AB%98%E7%AD%89%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1_%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A3%9F_%E4%B8%80%E8%88%AC%E9%A3%9F%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.jpg/1280px-%E6%B2%96%E7%B8%84%E5%B7%A5%E6%A5%AD%E9%AB%98%E7%AD%89%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1_%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A3%9F_%E4%B8%80%E8%88%AC%E9%A3%9F%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Shu1107",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "一般食レストラン"
+    }
+  ],
+  "writeup": [
+    {
+      "heading": "The place",
+      "text": "Henoko is one of the fifty-six neighbourhoods of Nago, Japan, located in the east coast of the city. The majority of the area is occupied by two United States Marine Corps bases, Camp Schwab and the Henoko Ammunition Depot. Reclamation of Oura Bay is also underway for the construction of a replacement facility for Marine Corps Air Station Futenma in Ginowan. It borders Futami to the north and Toyohara to the south. However, the only road connecting Futami and Toyohara is Japan National Route 329, which crosses Camp Schwab. It also borders Yofuke and Sukuda, but direct travel is impossible due to the large division caused by Camp Schwab. It is possible to travel to Yofuke via Futami. Okinawa National College of Technology, the only higher college in Okinawa Prefecture, is located in the ward."
+    },
+    {
+      "heading": "A little history",
+      "text": "Although artifacts from the shell midden period have been found at the Yanibama artifact site and the Oshihara shell midden within Camp Schwab, investigations have not progressed due to their location within the base. There are currently eight known archaeological sites in the Henoko district: the Oshihara site, the Omata site, the Oshihara Nagasaku artifact site, the Oshihara stone tool excavation site, the Yanibama artifact site, the Mishagawa settlement-related sites, the Ourasaki internment camp site, and the Nagasaki Kanehisa artifact site. However, excavation work is difficult due to the sites being located within the base or in areas slated for reclamation, and generally, excavated artifacts cannot be taken out of the base."
+    }
+  ],
+  "aiWritten": false,
+  "words": 247,
+  "generatedAt": "2026-12-03T18:03:07.736Z"
+}
