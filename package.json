@@ -1,0 +1,15 @@
+{
+  "name": "new-area",
+  "private": true,
+  "type": "module",
+  "description": "A new random local area somewhere on Earth, every day at 9:00 AM Toronto time.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "force": "node scripts/build.mjs --force",
+    "render": "node scripts/build.mjs --render"
+  },
+  "engines": { "node": ">=20" },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "*"
+  }
+}

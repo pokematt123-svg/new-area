@@ -1,0 +1,77 @@
+name: Daily area
+
+on:
+  schedule:
+    # GitHub cron runs in UTC. 9:00 AM Toronto is 13:00 UTC in summer and
+    # 14:00 UTC in winter, so we run at both; the script only acts once it's
+    # 9:00 or later in Toronto and today's area doesn't exist yet.
+    - cron: '2 13 * * *'
+    - cron: '2 14 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Pick a new area for today now (replaces today''s area)'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'site/style.css']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-area
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      # Optional. Leave the secret unset to keep everything free.
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Only needed for the optional AI write-up.
+      - name: Install optional AI client
+        if: ${{ env.ANTHROPIC_API_KEY != '' }}
+        run: npm install --no-audit --no-fund
+
+      - name: Pick today's area and build the site
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            node scripts/build.mjs --render
+          elif [ "${{ inputs.force }}" = "true" ]; then
+            node scripts/build.mjs --force
+          else
+            node scripts/build.mjs
+          fi
+
+      - name: Save the new area to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "New area for $(TZ=America/Toronto date +%F)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
