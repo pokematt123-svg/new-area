@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-04",
+  "qid": "Q398698",
+  "title": "Agurain/Salvatierra",
+  "url": "https://en.wikipedia.org/wiki/Agurain/Salvatierra",
+  "name": "Agurain/Salvatierra",
+  "description": "municipality in the province of Álava, Basque Country, Spain",
+  "country": "Spain",
+  "region": "Cuadrilla de Salvatierra-Arabako Lautadako kuadrilla",
+  "lat": 42.8525,
+  "lon": -2.38944444,
+  "voyage": null,
+  "photos": [
+    {
+      "file": "File:Agurain eta Arabako Lautada.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Agurain_eta_Arabako_Lautada.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Agurain_eta_Arabako_Lautada.JPG/1280px-Agurain_eta_Arabako_Lautada.JPG",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Iñaki LLM",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Town Agurain on the Alavese Plains (Basque Country), with mount Gorbea in the far background"
+    },
+    {
+      "file": "File:Agurain 2008 2 4.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Agurain_2008_2_4.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Agurain_2008_2_4.JPG/1280px-Agurain_2008_2_4.JPG",
+      "width": 1280,
+      "height": 1707,
+      "landscape": false,
+      "author": "Unai Fdz. de Betoño",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Aguraingo Donibane eliza."
+    },
+    {
+      "file": "File:Andra Mari Agurain 2008 2 4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Andra_Mari_Agurain_2008_2_4.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Andra_Mari_Agurain_2008_2_4.jpg/1280px-Andra_Mari_Agurain_2008_2_4.jpg",
+      "width": 1280,
+      "height": 977,
+      "landscape": true,
+      "author": "Unai Fdz. de Betoño",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Aguraingo Andra Mari eliza."
+    }
+  ],
+  "writeup": [
+    {
+      "heading": "The place",
+      "text": "Agurain in Basque or Salvatierra in Spanish, officially Agurain/Salvatierra, is a town and municipality located in the province of Álava in the Basque Autonomous Community, northern Spain. The municipality has a population of 5,155 inhabitants as of 2024 and is the most populous town in the cuadrilla of Llanada Alavesa. The town council is headed by Iñaki Beraza, a member of the Basque Nationalist Party (EAJ-PNV)."
+    },
+    {
+      "heading": "A little history",
+      "text": "Because of its location in the middle of a plain, Salvatierra has been an important crossroads as early as the Neolithic age, as evidenced by the presence of two important dolmens nearby. Most scholars locate the Roman manor Alba, a milestone in the Ab Asturica Burdigalam Roman road, in the nearby village of Albeniz; some others instead locate the manor in Salvatierra. The pass through the San Adrian tunnel and the plains around Salvatierra have evidence of prehistoric seasonal cattle migration, dolmens, and burial mounds. This route was used by the Romans and gained importance after the seizure of Gipuzkoa and Álava by the Kingdom of Castile."
+    }
+  ],
+  "aiWritten": false,
+  "words": 173,
+  "generatedAt": "2026-12-04T23:21:11.647Z"
+}
