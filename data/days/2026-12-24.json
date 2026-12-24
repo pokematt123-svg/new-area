@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-24",
+  "qid": "Q932125",
+  "title": "Deer Trail, Colorado",
+  "url": "https://en.wikipedia.org/wiki/Deer_Trail,_Colorado",
+  "name": "Deer Trail",
+  "description": "human settlement in Arapahoe County, Colorado, United States of America",
+  "country": "United States",
+  "region": "Arapahoe County",
+  "lat": 39.6225,
+  "lon": -104.045,
+  "voyage": null,
+  "photos": [
+    {
+      "file": "File:Deer Trail Colorado.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Deer_Trail_Colorado.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Deer_Trail_Colorado.JPG/1280px-Deer_Trail_Colorado.JPG",
+      "width": 1280,
+      "height": 987,
+      "landscape": true,
+      "author": "ERoss99",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Deer Trail, Colorado"
+    },
+    {
+      "file": "File:High Altitude Hydrogen Balloon.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Altitude_Hydrogen_Balloon.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/High_Altitude_Hydrogen_Balloon.JPG/1280px-High_Altitude_Hydrogen_Balloon.JPG",
+      "width": 1280,
+      "height": 1923,
+      "landscape": false,
+      "author": "camelNotation",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "Edge Of Space Science's (EOSS) high altitude hydrogen balloon ready for EOSS-187 launch with Colorado Space Grant's (GSG) Student Hands On Training (SHOT) ballo"
+    },
+    {
+      "file": "File:High Altitude Hydrogen Balloon with Payload.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:High_Altitude_Hydrogen_Balloon_with_Payload.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/High_Altitude_Hydrogen_Balloon_with_Payload.JPG/1280px-High_Altitude_Hydrogen_Balloon_with_Payload.JPG",
+      "width": 1280,
+      "height": 1923,
+      "landscape": false,
+      "author": "camelNotation",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "Edge Of Space Science's (EOSS) high altitude hydrogen balloon just after the EOSS-187 launch with Colorado Space Grant's (GSG) Student Hands On Training (SHOT) "
+    },
+    {
+      "file": "File:Filling Hydrogen Balloon.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Filling_Hydrogen_Balloon.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Filling_Hydrogen_Balloon.JPG/1280px-Filling_Hydrogen_Balloon.JPG",
+      "width": 1280,
+      "height": 1923,
+      "landscape": false,
+      "author": "camelNotation",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "Edge Of Space Science's (EOSS) high altitude hydrogen balloon filling for EOSS-187 launch with Colorado Space Grant's (GSG) Student Hands On Training (SHOT) bal"
+    }
+  ],
+  "writeup": [
+    {
+      "heading": "The place",
+      "text": "The Town of Deer Trail is a statutory town located in eastern Arapahoe County, Colorado, United States. The town population was 1,068 at the 2020 United States census, a +95.60% increase since the 2010 United States census. Deer Trail is a part of the Denver-Aurora-Centennial, CO Metropolitan Statistical Area and the Front Range Urban Corridor. The town is situated along Interstate 70, approximately 55 miles (89 km) east of Denver."
+    },
+    {
+      "heading": "A little history",
+      "text": "Deer Trail was founded when the Kansas Pacific Railway built a station in what is now Deer Trail in 1870. The town was platted by the railway in 1875 and soon became a shipping point for grain, livestock, and eggs. The Deer Trail, Colorado, post office opened on June 3, 1875. The Town of Deer Trail was incorporated on February 3, 1920. By the late 1920s Deer Trail grew into a town larger than it is today with two banks, five grocery stores, and three hotels. The Great Depression of the 1930s took a major toll on the town's economy, and a further blow took place in June 1965 when a devastating flood destroyed or severely damaged the businesses along main street."
+    }
+  ],
+  "aiWritten": false,
+  "words": 192,
+  "generatedAt": "2026-12-24T21:21:23.951Z"
+}
