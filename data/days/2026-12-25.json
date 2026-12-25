@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "qid": "Q1910592",
+  "title": "Fulton, Indiana",
+  "url": "https://en.wikipedia.org/wiki/Fulton,_Indiana",
+  "name": "Fulton",
+  "description": "town in Indiana, United States",
+  "country": "United States",
+  "region": "Fulton County",
+  "lat": 40.94638889,
+  "lon": -86.26416667,
+  "voyage": null,
+  "photos": [
+    {
+      "file": "File:Main Street 20-10-22 066.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Main_Street_20-10-22_066.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Main_Street_20-10-22_066.jpg/1280px-Main_Street_20-10-22_066.jpg",
+      "width": 1280,
+      "height": 853,
+      "landscape": true,
+      "author": "Chris Light",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Fulton, Indiana."
+    },
+    {
+      "file": "File:Fulton, IN, USA - panoramio (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fulton,_IN,_USA_-_panoramio_(1).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Fulton%2C_IN%2C_USA_-_panoramio_%281%29.jpg/1280px-Fulton%2C_IN%2C_USA_-_panoramio_%281%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Evan Nichols (Virtua…",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Fulton, IN, USA"
+    },
+    {
+      "file": "File:Fulton, IN, USA - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fulton,_IN,_USA_-_panoramio.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Fulton%2C_IN%2C_USA_-_panoramio.jpg/1280px-Fulton%2C_IN%2C_USA_-_panoramio.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Evan Nichols (Virtua…",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Fulton, IN, USA"
+    },
+    {
+      "file": "File:Fulton, IN, USA - panoramio (3).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fulton,_IN,_USA_-_panoramio_(3).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Fulton%2C_IN%2C_USA_-_panoramio_%283%29.jpg/1280px-Fulton%2C_IN%2C_USA_-_panoramio_%283%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Evan Nichols (Virtua…",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Fulton, IN, USA"
+    },
+    {
+      "file": "File:Fulton, IN, USA - panoramio (4).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fulton,_IN,_USA_-_panoramio_(4).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fulton%2C_IN%2C_USA_-_panoramio_%284%29.jpg/1280px-Fulton%2C_IN%2C_USA_-_panoramio_%284%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Evan Nichols (Virtua…",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Fulton, IN, USA"
+    },
+    {
+      "file": "File:Fulton, IN, USA - panoramio (2).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fulton,_IN,_USA_-_panoramio_(2).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Fulton%2C_IN%2C_USA_-_panoramio_%282%29.jpg/1280px-Fulton%2C_IN%2C_USA_-_panoramio_%282%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Evan Nichols (Virtua…",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Fulton, IN, USA"
+    }
+  ],
+  "writeup": [
+    {
+      "heading": "The place",
+      "text": "Fulton is a town in Liberty Township, Fulton County, Indiana, United States. As of the 2020 census, Fulton had a population of 303."
+    },
+    {
+      "heading": "A little history",
+      "text": "Fulton took its name from Fulton County. The Fulton post office was established in 1843. In 1850 the first log cabin was erected in Fulton. Robert Aitken and family were the first occupants of the cabin and occupied a saw mill in the town. The village roads and markers were laid out in 1851 by Judge Wright of Logansport. The first schoolhouse was erected in 1845. In 1909 the first brick school was built. In 1852 the first church was erected by the Methodists. In late 1853 the Baptists also organized a church. Robert Aitken, the first settler, was appointed by the government as first postmaster in 1851. A tannery was established in 1851, and then a second tannery in 1853."
+    }
+  ],
+  "aiWritten": false,
+  "words": 144,
+  "generatedAt": "2026-12-25T19:31:16.537Z"
+}
