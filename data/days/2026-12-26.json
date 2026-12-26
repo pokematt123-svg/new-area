@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-26",
+  "qid": "Q500397",
+  "title": "Bwindi Impenetrable National Park",
+  "url": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park",
+  "name": "Bwindi Impenetrable National Park",
+  "description": "national park in Uganda",
+  "country": "Uganda",
+  "region": "Kanungu District",
+  "lat": -1.01666667,
+  "lon": 29.68333333,
+  "voyage": {
+    "title": "Bwindi Impenetrable National Park",
+    "url": "https://en.wikivoyage.org/wiki/Bwindi_Impenetrable_National_Park"
+  },
+  "photos": [
+    {
+      "file": "File:Bwindi.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Bwindi.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bwindi.JPG/1280px-Bwindi.JPG",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Unknown author",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": ""
+    },
+    {
+      "file": "File:Bwindi Impenetrable National Park-112393.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park-112393.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bwindi_Impenetrable_National_Park-112393.jpg/1280px-Bwindi_Impenetrable_National_Park-112393.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Ron Van Oers",
+      "licence": "CC BY-SA 3.0 igo",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "caption": "Bwindi Impenetrable National Park (Uganda)"
+    },
+    {
+      "file": "File:Bwindi Impenetrable National Park-112416.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park-112416.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bwindi_Impenetrable_National_Park-112416.jpg/1280px-Bwindi_Impenetrable_National_Park-112416.jpg",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Ron Van Oers",
+      "licence": "CC BY-SA 3.0 igo",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "caption": "Bwindi Impenetrable National Park (Uganda)"
+    },
+    {
+      "file": "File:RangerBwindi2021.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:RangerBwindi2021.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/RangerBwindi2021.jpg",
+      "width": 1280,
+      "height": 694,
+      "landscape": true,
+      "author": "Eaksuganda",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "A Ranger in Bwindi"
+    },
+    {
+      "file": "File:Vervet Monkey in Uganda.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vervet_Monkey_in_Uganda.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Vervet_Monkey_in_Uganda.jpg/1280px-Vervet_Monkey_in_Uganda.jpg",
+      "width": 1280,
+      "height": 1809,
+      "landscape": false,
+      "author": "Rod Waddington",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Vervet Monkey"
+    },
+    {
+      "file": "File:ISS063-E-38889 - View of Earth.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS063-E-38889_-_View_of_Earth.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/ISS063-E-38889_-_View_of_Earth.jpg/1280px-ISS063-E-38889_-_View_of_Earth.jpg",
+      "width": 1280,
+      "height": 853,
+      "landscape": true,
+      "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+      "licence": "Public domain",
+      "licenceUrl": "https://commons.wikimedia.org/wiki/File:ISS063-E-38889_-_View_of_Earth.jpg",
+      "caption": "View of Earth taken during ISS Expedition 63."
+    },
+    {
+      "file": "File:ISS036-E-30336 - View of Earth.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS036-E-30336_-_View_of_Earth.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ISS036-E-30336_-_View_of_Earth.jpg/1280px-ISS036-E-30336_-_View_of_Earth.jpg",
+      "width": 1280,
+      "height": 852,
+      "landscape": true,
+      "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "licence": "Public domain",
+      "licenceUrl": "https://commons.wikimedia.org/wiki/File:ISS036-E-30336_-_View_of_Earth.jpg",
+      "caption": "View of Earth taken during ISS Expedition 36."
+    }
+  ],
+  "writeup": [
+    {
+      "heading": "The place",
+      "text": "Bwindi Impenetrable National Park is a national park in southwestern Uganda. It is part of the Bwindi Impenetrable Forest and is situated along the Democratic Republic of the Congo border next to the Virunga National Park and on the edge of the Albertine Rift. Composed of 321 km2 (124 sq mi) of both lowland and montane forest, it is accessible only on foot. It is a United Nations Educational, Scientific and Cultural Organization-designated World Heritage Site. Species diversity is a feature of the park. It provides habitat for 120 species of mammals, 350 species of birds, 310 species of butterflies, 27 species of frogs, chameleons, geckos, and many endangered species. Floristically, the park is among the most diverse forests in East Africa, with more than 1,000 flowering plant species, including 200 species of trees and 104 species of ferns."
+    },
+    {
+      "heading": "A little history",
+      "text": "In 1932, two blocks of the Bwindi Impenetrable Forest were designated as Crown Forest Reserves. The northern block was designated as the \"Kayonza Crown Forest Reserve\", and the southern block designated as the \"Kasatora Crown Forest Reserve\". These reserves had a combined area of 207 square kilometres (80 sq mi). In 1942, the two reserves were combined and enlarged, then renamed the Impenetrable Central Crown Forest. This new protected area covered 298 square kilometres (115 sq mi) and was under the joint control of the Ugandan government's game and forest departments."
+    },
+    {
+      "heading": "If you go",
+      "text": "There are four main points for viewing mountain gorillas: Buhoma, Ruhija, Rushaga and Nkuringo. All the four sectors offer similar opportunities to see the gorillas in their natural habitat. To see the mountain gorillas, you must obtain a gorilla permit."
+    }
+  ],
+  "aiWritten": false,
+  "words": 270,
+  "generatedAt": "2026-12-26T17:56:53.845Z"
+}
