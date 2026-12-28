@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-28",
+  "qid": "Q1359998",
+  "title": "Pebble Island",
+  "url": "https://en.wikipedia.org/wiki/Pebble_Island",
+  "name": "Pebble Island",
+  "description": "island in the Falkland Islands",
+  "country": "United Kingdom",
+  "region": "Falkland Islands",
+  "lat": -51.30305556,
+  "lon": -59.62944444,
+  "voyage": {
+    "title": "Pebble Island",
+    "url": "https://en.wikivoyage.org/wiki/Pebble_Island"
+  },
+  "photos": [
+    {
+      "file": "File:Pebble Island - Falkland Islands.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pebble_Island_-_Falkland_Islands.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Pebble_Island_-_Falkland_Islands.jpg/1280px-Pebble_Island_-_Falkland_Islands.jpg",
+      "width": 1280,
+      "height": 1014,
+      "landscape": true,
+      "author": "NASA Johnson Space Center - Earth Sciences and Image Analysis (NASA-JSC-ES&amp;IA)",
+      "licence": "Public domain",
+      "licenceUrl": "https://commons.wikimedia.org/wiki/File:Pebble_Island_-_Falkland_Islands.jpg",
+      "caption": "Satellite image of Pebble Island in the Falkland Islands"
+    },
+    {
+      "file": "File:Sheep corrals (49757759271).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheep_corrals_(49757759271).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sheep_corrals_%2849757759271%29.jpg/1280px-Sheep_corrals_%2849757759271%29.jpg",
+      "width": 1280,
+      "height": 858,
+      "landscape": true,
+      "author": "chris lovelock",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Pentax ME Super SMC Pentax-M f/2.8 28mm Agfa Precisa 100"
+    },
+    {
+      "file": "File:Pebble Island jetty (49705669127).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pebble_Island_jetty_(49705669127).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pebble_Island_jetty_%2849705669127%29.jpg/1280px-Pebble_Island_jetty_%2849705669127%29.jpg",
+      "width": 1280,
+      "height": 1280,
+      "landscape": false,
+      "author": "chris lovelock",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Agfa Isolette I CineStill 50D"
+    },
+    {
+      "file": "File:Sunset over Pebble Island (49757758921).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunset_over_Pebble_Island_(49757758921).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sunset_over_Pebble_Island_%2849757758921%29.jpg/1280px-Sunset_over_Pebble_Island_%2849757758921%29.jpg",
+      "width": 1280,
+      "height": 858,
+      "landscape": true,
+      "author": "chris lovelock",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Pentax ME Super SMC Pentax-M f/2.8 28mm Agfa Precisa 100"
+    },
+    {
+      "file": "File:Rotting away (49758090997).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rotting_away_(49758090997).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rotting_away_%2849758090997%29.jpg/1280px-Rotting_away_%2849758090997%29.jpg",
+      "width": 1280,
+      "height": 1911,
+      "landscape": false,
+      "author": "chris lovelock",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Pentax ME Super Agfa Precisa 100"
+    },
+    {
+      "file": "File:Old wreck (49757229018).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_wreck_(49757229018).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Old_wreck_%2849757229018%29.jpg/1280px-Old_wreck_%2849757229018%29.jpg",
+      "width": 1280,
+      "height": 858,
+      "landscape": true,
+      "author": "chris lovelock",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Pentax ME Super Agfa Precisa 100"
+    },
+    {
+      "file": "File:ISS006-E-24220 - View of the Falkland Islands.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS006-E-24220_-_View_of_the_Falkland_Islands.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ISS006-E-24220_-_View_of_the_Falkland_Islands.jpg/1280px-ISS006-E-24220_-_View_of_the_Falkland_Islands.jpg",
+      "width": 1280,
+      "height": 871,
+      "landscape": true,
+      "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "licence": "Public domain",
+      "licenceUrl": "https://commons.wikimedia.org/wiki/File:ISS006-E-24220_-_View_of_the_Falkland_Islands.jpg",
+      "caption": "View of the Falkland Islands taken during ISS Expedition 6."
+    }
+  ],
+  "writeup": [
+    {
+      "heading": "The place",
+      "text": "Pebble Island is one of the Falkland Islands, situated north of West Falkland. It is possibly named after the peculiarly spherical pebbles found at its western tip."
+    },
+    {
+      "heading": "A little history",
+      "text": "The settlement's Spanish name \"Puerto Calderón\" (meaning \"port of the cauldron [or vat]\") reflects the area's early history in sealing, and hunting penguins for oil. The farm was established in 1846 by John Markham Dean (elsewhere, John Henry Dean), an Englishman who bought Pebble and three neighbouring islands for £400. Dean's family concern passed on to Dean Brothers Ltd, and was managed locally by Raymond Evans (and formerly his father Griff), the great nephew of Johnny Evans who introduced sheep to the island and slaughtered the first feral cattle."
+    },
+    {
+      "heading": "If you go",
+      "text": "The numerous small ponds on this island make it an excellent destination for birders. Large colonies of rockhopper penguins, gentoo penguins, magellanic penguins and imperial cormorants are found along the coasts, while turkey vultures, black-necked swans, and other species can be found among the ponds."
+    }
+  ],
+  "aiWritten": false,
+  "words": 161,
+  "generatedAt": "2026-12-28T23:36:43.879Z"
+}
