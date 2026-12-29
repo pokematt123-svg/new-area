@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-29",
+  "qid": "Q36433",
+  "title": "Porto",
+  "url": "https://en.wikipedia.org/wiki/Porto",
+  "name": "Porto",
+  "description": "municipality in Porto District, Portugal",
+  "country": "Portugal",
+  "region": "Porto District",
+  "lat": 41.15,
+  "lon": -8.6108,
+  "voyage": {
+    "title": "Porto",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+  },
+  "photos": [
+    {
+      "file": "File:Puente Don Luis I, Oporto, Portugal, 2012-05-09, DD 13.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_13.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG/1280px-Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG",
+      "width": 1280,
+      "height": 790,
+      "landscape": true,
+      "author": "Diego Delso",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Dom Luis I bridge over the Douro river connecting Vila Nova de Gaia and Porto, in Portugal."
+    },
+    {
+      "file": "File:87073-Porto (49051762883).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:87073-Porto_(49051762883).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/87073-Porto_%2849051762883%29.jpg/1280px-87073-Porto_%2849051762883%29.jpg",
+      "width": 1280,
+      "height": 853,
+      "landscape": true,
+      "author": "xiquinhosilva from Cacau",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "87073-Porto"
+    },
+    {
+      "file": "File:Autocarro STCP (Porto).JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Autocarro_STCP_(Porto).JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Autocarro_STCP_%28Porto%29.JPG",
+      "width": 1280,
+      "height": 960,
+      "landscape": true,
+      "author": "Manuel de Sousa",
+      "licence": "Public domain",
+      "licenceUrl": "https://commons.wikimedia.org/wiki/File:Autocarro_STCP_(Porto).JPG",
+      "caption": "MAN NL263 Caetano CNG bus (#3024) at Praça da Liberdade, Porto, Portugal."
+    },
+    {
+      "file": "File:Ayuntamiento de Oporto, Portugal, 2012-05-09, DD 03.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Oporto,_Portugal,_2012-05-09,_DD_03.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ayuntamiento_de_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_03.JPG/1280px-Ayuntamiento_de_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_03.JPG",
+      "width": 1280,
+      "height": 908,
+      "landscape": true,
+      "author": "Diego Delso",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Porto city Hall, Portugal"
+    },
+    {
+      "file": "File:Azuelo tile mural at Porto Cathedral.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Azuelo_tile_mural_at_Porto_Cathedral.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Azuelo_tile_mural_at_Porto_Cathedral.jpg/1280px-Azuelo_tile_mural_at_Porto_Cathedral.jpg",
+      "width": 1280,
+      "height": 937,
+      "landscape": true,
+      "author": "Peter K Burian",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Azuelo tile mural and Gothic elements at Porto Cathedral, Portugal"
+    },
+    {
+      "file": "File:Catedral de Oporto, Portugal, 2012-05-09, DD 13.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Oporto,_Portugal,_2012-05-09,_DD_13.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Catedral_de_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG/1280px-Catedral_de_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG",
+      "width": 1280,
+      "height": 1929,
+      "landscape": false,
+      "author": "Diego Delso",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Cathedral of Porto, Portugal"
+    },
+    {
+      "file": "File:Cave do Vinho do Porto 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cave_do_Vinho_do_Porto_03.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cave_do_Vinho_do_Porto_03.jpg/1280px-Cave_do_Vinho_do_Porto_03.jpg",
+      "width": 1280,
+      "height": 850,
+      "landscape": true,
+      "author": "Peter from Wellesley",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Port barrels in a Wine cellar, Vila Nova de Gaia, Portugal."
+    }
+  ],
+  "writeup": [
+    {
+      "heading": "The place",
+      "text": "Porto, also known in English as Oporto, is the second largest city in Portugal, after Lisbon. It is the capital of the Porto District and one of the Iberian Peninsula's major urban areas. Porto city proper, which is the entire municipality of Porto, is small compared to its metropolitan area, with an estimated population of 273,476 people in a municipal area of 41.42 km2 (16 sq mi). As of 2025, the Porto metropolitan area has around 1.9 million people in an area of 2,395 km2 (925 sq mi), making it the second-largest urban area in Portugal. It is recognized as a global city with a Gamma + rating from the Globalization and World Cities Research Network."
+    },
+    {
+      "heading": "A little history",
+      "text": "Before the Roman conquest, the region was inhabited by the Gallaeci, a Celtic people. Archaeological ruins from this period have been uncovered in several locations. Findings suggest that human settlements existed at the mouth of the Douro River as early as the 8th century BC, possibly indicating the presence of a Phoenician trading post. Under the Roman Empire, Porto (then known as Portus Cale) developed into a significant commercial hub, facilitating trade between Olissipona (modern Lisbon) and Bracara Augusta (modern Braga)."
+    },
+    {
+      "heading": "If you go",
+      "text": "Porto is a mysterious city that reveals its charm to the visitor through time. Take your time, wander through the mazes and alleys of the city. Take in the old, bohemian spirit of the city. Hike through the Ribeira and Foz do Douro regions (the latter, at sunset)."
+    }
+  ],
+  "aiWritten": false,
+  "words": 245,
+  "generatedAt": "2026-12-29T21:02:52.421Z"
+}
