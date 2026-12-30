@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-30",
+  "qid": "Q146509",
+  "title": "Krzeszowice",
+  "url": "https://en.wikipedia.org/wiki/Krzeszowice",
+  "name": "Krzeszowice",
+  "description": "city of Poland",
+  "country": "Poland",
+  "region": "Gmina Krzeszowice",
+  "lat": 50.13333333,
+  "lon": 19.63333333,
+  "voyage": null,
+  "photos": [
+    {
+      "file": "File:Kościół par. p.w. św. Marcina, Krzeszowice, A-293 M 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_par._p.w._%C5%9Bw._Marcina,_Krzeszowice,_A-293_M_03.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ko%C5%9Bci%C3%B3%C5%82_par._p.w._%C5%9Bw._Marcina%2C_Krzeszowice%2C_A-293_M_03.jpg/1280px-Ko%C5%9Bci%C3%B3%C5%82_par._p.w._%C5%9Bw._Marcina%2C_Krzeszowice%2C_A-293_M_03.jpg",
+      "width": 1280,
+      "height": 853,
+      "landscape": true,
+      "author": "Piotrekwas",
+      "licence": "CC BY-SA 3.0 pl",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+      "caption": "Kościół par. p.w. św. Marcina, Krzeszowice - widok ogólny"
+    },
+    {
+      "file": "File:Album widokow Krakowa i jego okolic. Z. 1-3 1862 (296947) (cropped).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Album_widokow_Krakowa_i_jego_okolic._Z._1-3_1862_(296947)_(cropped).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Album_widokow_Krakowa_i_jego_okolic._Z._1-3_1862_%28296947%29_%28cropped%29.jpg/1280px-Album_widokow_Krakowa_i_jego_okolic._Z._1-3_1862_%28296947%29_%28cropped%29.jpg",
+      "width": 1280,
+      "height": 905,
+      "landscape": true,
+      "author": "Unknown authorUnknown author",
+      "licence": "Public domain",
+      "licenceUrl": "https://commons.wikimedia.org/wiki/File:Album_widokow_Krakowa_i_jego_okolic._Z._1-3_1862_(296947)_(cropped).jpg",
+      "caption": "Tytuł: Album widoków Krakowa i jego okolic. Z. 1-3Adres wydawniczy: Kraków : Lit. M. Salba, [1862] ({s.l. : s.n.)Gatunek: Forma i typ: grafiki i rysunkiOpis fiz"
+    },
+    {
+      "file": "File:DworzecKolejowy-WidokOdStronyUlicy-POL, Krzeszowice.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:DworzecKolejowy-WidokOdStronyUlicy-POL,_Krzeszowice.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/DworzecKolejowy-WidokOdStronyUlicy-POL%2C_Krzeszowice.jpg/1280px-DworzecKolejowy-WidokOdStronyUlicy-POL%2C_Krzeszowice.jpg",
+      "width": 1280,
+      "height": 776,
+      "landscape": true,
+      "author": "Mach240390",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Dworzec Kolejowy w Krzeszowicach - widok od strony ulicy."
+    },
+    {
+      "file": "File:Leśniczówka, Krzeszowice, A-471 M 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Le%C5%9Bnicz%C3%B3wka,_Krzeszowice,_A-471_M_03.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Le%C5%9Bnicz%C3%B3wka%2C_Krzeszowice%2C_A-471_M_03.jpg/1280px-Le%C5%9Bnicz%C3%B3wka%2C_Krzeszowice%2C_A-471_M_03.jpg",
+      "width": 1280,
+      "height": 853,
+      "landscape": true,
+      "author": "Piotrekwas",
+      "licence": "CC BY-SA 3.0 pl",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+      "caption": "Leśniczówka, Krzeszowice"
+    },
+    {
+      "file": "File:Pałac Vauxhall, Krzeszowice, A-532 M 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Vauxhall,_Krzeszowice,_A-532_M_01.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pa%C5%82ac_Vauxhall%2C_Krzeszowice%2C_A-532_M_01.jpg/1280px-Pa%C5%82ac_Vauxhall%2C_Krzeszowice%2C_A-532_M_01.jpg",
+      "width": 1280,
+      "height": 853,
+      "landscape": true,
+      "author": "Piotrekwas",
+      "licence": "CC BY-SA 3.0 pl",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+      "caption": "Pałac Vauxhall, Krzeszowice"
+    },
+    {
+      "file": "File:Zdrój „Kapliczka pod Matką Boską”, Krzeszowice, A-472 M 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zdr%C3%B3j_%E2%80%9EKapliczka_pod_Matk%C4%85_Bosk%C4%85%E2%80%9D,_Krzeszowice,_A-472_M_03.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Zdr%C3%B3j_%E2%80%9EKapliczka_pod_Matk%C4%85_Bosk%C4%85%E2%80%9D%2C_Krzeszowice%2C_A-472_M_03.jpg/1280px-Zdr%C3%B3j_%E2%80%9EKapliczka_pod_Matk%C4%85_Bosk%C4%85%E2%80%9D%2C_Krzeszowice%2C_A-472_M_03.jpg",
+      "width": 1280,
+      "height": 853,
+      "landscape": true,
+      "author": "Piotrekwas",
+      "licence": "CC BY-SA 3.0 pl",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+      "caption": "Zdrój tzw. „Kapliczka pod Matką Boską”, Krzeszowice (zabytek nr rejestr. A-472/M)"
+    },
+    {
+      "file": "File:Zespół pałacowy Potockich- pałac (tzw. nowy), Krzeszowice, A-643 M 05.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zesp%C3%B3%C5%82_pa%C5%82acowy_Potockich-_pa%C5%82ac_(tzw._nowy),_Krzeszowice,_A-643_M_05.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Zesp%C3%B3%C5%82_pa%C5%82acowy_Potockich-_pa%C5%82ac_%28tzw._nowy%29%2C_Krzeszowice%2C_A-643_M_05.jpg/1280px-Zesp%C3%B3%C5%82_pa%C5%82acowy_Potockich-_pa%C5%82ac_%28tzw._nowy%29%2C_Krzeszowice%2C_A-643_M_05.jpg",
+      "width": 1280,
+      "height": 853,
+      "landscape": true,
+      "author": "Piotrekwas",
+      "licence": "CC BY-SA 3.0 pl",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+      "caption": "Zespół pałacowy Potockich - pałac (tzw. nowy), Krzeszowice - widok ogólny"
+    }
+  ],
+  "writeup": [
+    {
+      "heading": "The place",
+      "text": "Krzeszowice [kʂɛʂɔˈvʲit͡sɛ] is a town in southern Poland, situated in the Lesser Poland Voivodeship. As of 2004, its population was 9,993. Krzeszowice belongs to Kraków Metropolitan Area, and lies 25 kilometers west of the center of the city of Kraków. The town has a rail station, on a major route from Kraków to Katowice, and lies along National Road Nr. 79, which goes from Warsaw to Bytom. In 1928–1966 the town had the status of a spa. Krzeszowice has a sports club called Świt, founded in 1923. Krzeszowice is located in southern part of the Kraków-Częstochowa Upland, with numerous caves and valleys in the area. In 1981, when the Complex of Jura Landscape Parks was created, three parks from the gmina of Krzeszowice were added to it (Rudnia Landscape Park, Tenczynek Landscape Park and Kraków Valleys Landscape Park). In 2008, it was selected with 19 villages of Europe - Germany, Poland, Italy and Spain - for the Spanish documentary film \"Villages of Europe\" Pueblos de Europa, produced by Juan Frutos."
+    },
+    {
+      "heading": "A little history",
+      "text": "First mention of Krzeszowice comes from 1286, when Bishop of Kraków, Paweł z Przemankowa, allowed a man named Fryczek Freton to locate the village of Cressouicy. By 1337, Krzeszowice already had a wooden church of St. Martin. In the mid-15th century, it had a school and a public house. In 1555, Krzeszowice belonged to Stanisław Tęczynski, then it was owned by several noble families - the Sieniawski family, Opaliński family, Czartoryski family, Lubomirski family and, since 1816, the Potocki family. In the early 17th century, the advantages of local mineral water were discovered by Krzeszowice parish priest, reverend Bernard Bocheński, who mentioned it in the 1625 parish records. In 1778, Prince August Czartoryski opened here first baths, and soon afterwards, patients began visiting Krzeszowice."
+    }
+  ],
+  "aiWritten": false,
+  "words": 294,
+  "generatedAt": "2026-12-30T23:45:09.356Z"
+}
